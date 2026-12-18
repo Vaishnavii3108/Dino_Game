@@ -1,0 +1,38 @@
+
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+}
+
+h1 {
+    color: #2e7d32;
+    font-size: 40px;
+}
+
+#game {
+    width: 600px;
+    height: 200px;
+    background-color: white;
+    border: 3px solid #333;
+    margin: 30px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#dino {
+    font-size: 40px;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+}
+
+
+
+#obstacle {
+    font-size: 40px;
+    position: absolute;
+    bottom: 0;
+    left: 550px;
+    display: block;
+}
